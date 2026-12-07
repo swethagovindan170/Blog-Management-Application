@@ -1,0 +1,10 @@
+node_modules
+.next
+.env
+.env.local
+*.log
+backend/public/uploads/*
+!backend/public/uploads/.gitkeep
+AGENTS.md
+CLAUDE.md
+.claude
